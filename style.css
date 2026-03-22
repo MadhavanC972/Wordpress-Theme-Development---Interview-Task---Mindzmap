@@ -1,0 +1,681 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.enq-btn{
+    background: #01AEEA;
+    border-radius: 30px;
+    color:white;
+    padding:10px 20px;
+    text-decoration: none;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.nav-link{
+    font-family: "Noto Sans", sans-serif;
+    color: white!important;
+}
+
+.navbar-nav{
+    gap: 25px;
+}
+
+.banner{
+    background: url(assets/images/banner.png);
+    height: 800px;
+    width: auto;
+    background-size:cover;
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+}
+
+
+ .navbar {
+    transition: background-color 0.3s ease-in-out;
+}
+
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.8) !important; 
+}
+
+
+/*-----Banner----*/
+
+.top-head{
+    color: #01AEEA;
+    text-transform: uppercase;
+opacity: 1;
+font-family: "Noto Sans", sans-serif;
+font-size:14px;
+}
+
+.ban-content{
+    padding-top:0px;
+}
+
+.banner-head{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+font-size: 48px;
+line-height: 1.4;
+}
+
+.ban-para{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+font-size: 16px;
+line-height: 1.6;
+}
+
+.trab-btn{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+
+line-height: 1.6;
+}
+
+.bo-tit{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+    padding-left:10px;
+}
+
+
+.ban-box{
+    display: flex;
+    align-items: center;
+}
+
+
+/*----About Us----*/
+
+.abt-sec{
+    background: #000000;
+    padding: 90px 0px;
+    display: flex;
+    align-items: center;
+}
+
+.count-head{
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+    font-size:50px;
+    font-weight:700;
+}
+
+.count-subhead{
+    color: #FFFFFF;
+    font-family: "Noto Sans", sans-serif;
+    font-size:20px;
+    font-weight:400;
+    opacity: 1;
+}
+
+.count-2{
+    margin-left: 100px;
+    position: relative;
+    padding-left:80px;
+    
+}
+
+.count-2::before{
+    content: '';
+    position: absolute;
+    background: linear-gradient(180deg, #000000 0%, #C1C1C1 49%, #000000 100%);
+    opacity: 1;
+    top: 0;
+    left: 0px; /* Ensure this value is correct for your layout */
+    width: 2px;
+    height: 146px;
+    
+}
+
+.abt-count{
+    margin-bottom: 20px;
+}
+
+.abt-img{
+    width:100%;
+    padding: 20px;
+}
+
+
+.abt-content{
+    padding:60px 30px 0px 0px;
+}
+
+
+/*---Service----*/
+
+.service-sec{
+    background: #ECF1FB;
+    padding: 80px 0px;
+}
+
+.banner-head-ser{
+    color: #000000;
+    font-family: "Noto Sans", sans-serif;
+font-size: 44px;
+line-height: 1.4;
+font-weight: 600;
+
+}
+
+.ser-box{
+    background: #FFFFFF;
+    display: flex;
+    padding:50px ;
+    width:600px;
+    position: relative;
+}
+
+.ser-right-img{
+    position: absolute;
+    top:0px;
+    right:0px;
+}
+
+.ser-left-content{
+    padding-right:270px;
+}
+
+.ser-head{
+    color: #000000;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 26px;
+    font-weight:700;
+}
+
+.ser-subhead{
+    color: #000000;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 15px;
+}
+
+/*----Slider----*/
+.slider-sec{
+    padding: 80px 0px 140px 0px;
+    position: relative;
+}
+
+.slide-content{
+    background: #F5F7FE;
+    padding: 20px;
+}
+
+.slidebox--head{
+    color: #000000;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 20px;
+    font-weight:700;
+}
+
+.slide-btn{
+    color: #01AEEA;
+    text-decoration: none;
+    font-family: "Noto Sans", sans-serif;
+}
+
+
+#left-arrow{
+    position: absolute;
+    top:-80px;
+    left:80%;
+    background: #01AEEA;
+
+    border-radius: 50%; /* Makes it a circle */
+    width:50px;
+    height:50px;
+    box-shadow: none!important;
+   text-shadow: none!important;
+}
+
+
+#right-arrow{
+    position: absolute;
+    top:-80px;
+    right:10%;
+    background: #01AEEA;
+    border-radius: 50%; /* Makes it a circle */
+    width:50px;
+    height:50px;
+}
+
+.call-banner{
+    background: url(assets/images/NoPath\ -\ Copy\ \(14\).png);
+    height: 400px;
+    width: auto;
+    background-size:cover;
+    margin-top: -80px;
+    display: flex;
+    align-items: center;
+}
+
+.blue-bg{
+    background: #002c7b;
+    padding:30px;
+    border-radius: 10px;
+    position: relative;
+    top:-60px;
+}
+
+
+/*----Video Sect----*/
+
+.iframe-container {
+    position: relative;
+    display: inline-block;
+    height: 400px;
+    width: 400px;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px; /* Adjust size */
+    opacity: 1; /* Make it slightly transparent */
+}
+
+
+.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+
+.testimonial{
+    position: relative;
+}
+
+
+/*-----Testimonial-----*/
+
+#test-left{
+    position:absolute;
+    top:360px;
+    left:0px;
+}
+
+#test-right{
+    position:absolute;
+    top:360px;
+    right:520px;
+}
+.video-sec{
+    padding: 200px 0px 80px 0px;
+    background: #f7f7f7;
+    margin-top: -170px;
+}
+
+.testimonial{
+    padding-top:50px;
+}
+
+/*----Partners------*/
+
+.partner-head{
+    color:#000000;
+    font-size:20px;
+    font-family: "Noto Sans", sans-serif;
+    text-align: center;
+}
+
+.partner{
+    padding:60px 0px;
+}
+
+
+/*-----Map sec-----*/
+
+.map-sec{
+background: #00358D;
+padding:80px 0px;
+}
+
+
+.map-head-ser{
+    color:white;
+    font-size:36px;
+    font-family: "Noto Sans", sans-serif;
+    text-align: left;
+}
+
+
+.map-para{
+    color:white;
+    font-size:15px;
+    font-family: "Noto Sans", sans-serif;
+    text-align: justify;
+}
+
+.mapleft-content{
+    padding:40px 0px;
+}
+
+
+/*-----toggle sec-----*/
+
+.toggle-sec{
+    padding:80px 0px;
+}
+
+
+/*------Blog--------*/
+
+.blog{
+    background:#EFEFEF;
+    padding:80px 0px 150px 0px;
+}
+
+.top-blog-head{
+    color:#000000;
+    font-size:14px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.top-blog-para{
+    color:#000000;
+    font-size:16px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.blog-box-content{
+    padding:20px 20px;
+    background: #F5F7FE;
+}
+
+.blog-inner{
+    margin-top: -130px;
+    padding:0px 0px 60px 0px;
+}
+
+/*-----Footer-----*/
+
+footer{
+    background: #00358D;
+    padding:80px 0px 20px 0px;
+}
+
+.footer-head{
+    color:#FFFFFF;
+    font-size:18px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.footer-subhead{
+    color:#FFFFFF;
+    font-size:16px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.footer-para{
+    color:#FFFFFF;
+    font-size:14px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+
+.footer-list{
+    color:#FFFFFF;
+    font-size:16px;
+    font-family: "Noto Sans", sans-serif;
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+}
+
+.footer-list li a{
+    color:#FFFFFF;
+    font-size:16px;
+    font-family: "Noto Sans", sans-serif;
+    list-style-type: none;
+    margin: 0;
+    padding:0;
+    text-decoration: none;
+    line-height: 1.8;
+}
+
+.social-head{
+    color:#FFFFFF;
+    font-size:16px;
+    font-family: "Noto Sans", sans-serif;
+}
+
+
+.social-head{
+    position: relative;
+    top:10px;
+}
+
+.socialicon{
+    float: right;
+}
+
+.divider{
+    color:white;
+    
+}
+
+.partner-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between; 
+    gap: 15px; 
+}
+
+.ban-points {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; 
+    gap: 20px; 
+}
+
+
+/*---Mobile Responsive----*/
+
+@media screen and (max-width:780px){
+    .banner-head{
+        color: white;
+        font-family: "Noto Sans", sans-serif;
+    font-size: 24px;
+    line-height: 1.4;
+    width: 100%;
+    }
+    .navbar-toggler{
+        background: white!important;
+    }
+
+    .ban-points {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px;
+        text-align: center;
+    }
+
+    .banner{
+        background: url(assets/images/banner.png);
+        height: 800px;
+        width: 100%;
+        background-size:cover;
+        margin-top: 0px;
+        display: flex;
+        align-items: center;
+    }
+
+    .enq-btn{
+        background: #01AEEA;
+        border-radius: 30px;
+        color:white;
+        padding:10px 10px;
+        text-decoration: none;
+        font-family: "Noto Sans", sans-serif;
+        font-size: 14px;
+    }
+    .bo-tit{
+        color: white;
+        font-family: "Noto Sans", sans-serif;
+        padding-left:10px;
+        font-size:12px;
+    }
+
+    .abt-content{
+        padding:40px 0px 0px 0px;
+    }
+    
+    .count-2{
+        margin-left: 10px;
+        position: relative;
+        padding-left:40px;
+        
+    }
+    .count-subhead{
+        color: #FFFFFF;
+        font-family: "Noto Sans", sans-serif;
+        font-size:16px;
+        font-weight:400;
+        opacity: 1;
+    }
+    .banner-head-ser{
+        color: #000000;
+        font-family: "Noto Sans", sans-serif;
+    font-size: 24px;
+    line-height: 1.4;
+    font-weight: 600;
+    
+    }
+    .ser-box{
+        background: #FFFFFF;
+        display: flex;
+        padding:30px ;
+        width:400px;
+        position: relative;
+    }
+    .ser-right-img{
+        width:180px;
+    }
+    .ser-head{
+        color: #000000;
+        font-family: "Noto Sans", sans-serif;
+        font-size: 18px;
+        font-weight:700;
+    }
+    
+    .ser-subhead{
+        color: #000000;
+        font-family: "Noto Sans", sans-serif;
+        font-size: 14px;
+    }
+    .ser-left-content{
+        padding-right:120px;
+    }
+    
+
+#left-arrow{
+    position: absolute;
+    top:-130px;
+    left:70%;
+    background: #01AEEA;
+
+    border-radius: 50%; /* Makes it a circle */
+    width:50px;
+    height:50px;
+    box-shadow: none!important;
+   text-shadow: none!important;
+}
+
+
+#right-arrow{
+    position: absolute;
+    top:-130px;
+    right:0%;
+    background: #01AEEA;
+    border-radius: 50%; /* Makes it a circle */
+    width:50px;
+    height:50px;
+}
+
+.ban-points{
+    display: grid!important;
+    grid-template-columns: 1fr; /* One column */
+    gap: 10px;
+}
+
+.partner-images{
+    display: grid!important;
+    grid-template-columns: 2fr; /* One column */
+    gap: 10px;
+}
+
+.iframe-container {
+    position: relative;
+    display: inline-block;
+    height: 400px;
+    width: 400px;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px; /* Adjust size */
+    opacity: 1; /* Make it slightly transparent */
+}
+
+.partner-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on smaller screens */
+    gap: 10px;
+    justify-items: center;
+}
+
+.partner-images img {
+    max-width: 100px; /* Adjust logo size */
+    height: auto;
+}
+
+.map-head-ser{
+    font-size:24px;
+}
+
+/* #test-left{
+    position:absolute;
+    top:-10px;
+    left:280px;
+}
+
+#test-right{
+    position:absolute;
+    top:-10px;
+    right:30px;
+} */
+
+#test-left{
+    position:absolute;
+    top:0px;
+    left:0px;
+}
+
+#test-right{
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+}
